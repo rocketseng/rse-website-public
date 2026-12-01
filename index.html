@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Rocket Science Engineering</title>
-<meta name="description" content="Specialized engineering for air defense critical subsystems. Seekers, solid state motors, flight control, rocket design." />
+<meta name="description" content="Specialized engineering for air defense critical subsystems. Seekers, solid motors, flight control, rocket design." />
 <link rel="icon" type="image/png" href="/assets/rse-logo-mark-BDW9lHj4.png" />
-  <link rel="stylesheet" crossorigin href="/assets/site-BPLyLzA6.css">
+  <link rel="stylesheet" crossorigin href="/assets/site-DSpuK2SI.css">
 </head>
 <body>
 
@@ -29,7 +29,7 @@
   </div>
 
   <div class="hero-panel">
-    <p class="hp-body">Air defense is hard. Whatever the effector, interceptors face the same core challenges in guidance, propulsion, control and aerodynamics. And as threats evolve, designs must keep pace.<br /><strong class="hp-kicker">We deliver the smart engineering and short development cycles that make that possible.</strong></p>
+    <p class="hp-body">Air defense is hard. Whatever the effector, interceptors face the same core challenges in guidance, propulsion, control and aerodynamics. And as threats evolve, designs must keep pace. <strong class="hp-kicker">We deliver the smart engineering and short development cycles that make that possible.</strong></p>
   </div>
 
 </div>
@@ -46,8 +46,7 @@
       <img src="/assets/radar-front-CjMsQFp1.webp" width="900" height="790" loading="lazy" decoding="async" alt="Radar seeker head" />
     </figure>
     <div class="cell-txt">
-      <span class="num num--big">01</span>
-      <h3 class="cell-title">Seekers</h3>
+      <div class="cell-head"><span class="num num--big">01</span><h3 class="cell-title">Seekers</h3></div>
       <p class="body">EO/IR and active radar guidance for autonomous terminal engagement: Development of tailored algorithms, sensors simulation and hardware optimized for cost or performance.</p>
     </div>
   </div>
@@ -57,8 +56,7 @@
       <img src="/assets/tube-back-D99w93fG.webp" width="900" height="648" loading="lazy" decoding="async" alt="Solid rocket motor case, rear view showing the nozzle end" />
     </figure>
     <div class="cell-txt">
-      <span class="num num--big">02</span>
-      <h3 class="cell-title">Solid State Motors</h3>
+      <div class="cell-head"><span class="num num--big">02</span><h3 class="cell-title">Solid Motors</h3></div>
       <p class="body">Propulsion for short-to-medium range air defense: sustainers and boosters, wide Isp range, thrust curve engineering, case and nozzle design.</p>
     </div>
   </div>
@@ -78,8 +76,7 @@
       </svg>
     </figure>
     <div class="cell-txt">
-      <span class="num num--big">03</span>
-      <h3 class="cell-title">Flight Control</h3>
+      <div class="cell-head"><span class="num num--big">03</span><h3 class="cell-title">Flight Control</h3></div>
       <p class="body">Autopilot system architecture, control algorithm development, simulation, and actuator integration for high-maneuverability flight, plus custom hardware platform design.</p>
     </div>
   </div>
@@ -89,8 +86,7 @@
       <img src="/assets/rocket_design_v3-D87GXrB2.webp" width="607" height="314" loading="lazy" decoding="async" alt="Carbon-fibre rocket airframe with tail fins" />
     </figure>
     <div class="cell-txt">
-      <span class="num num--big">04</span>
-      <h3 class="cell-title">Rocket Design</h3>
+      <div class="cell-head"><span class="num num--big">04</span><h3 class="cell-title">Rocket Design</h3></div>
       <p class="body">Full rocket architecture: aerodynamics, structures, thermal management, and subsystem integration into a production-ready design package.</p>
     </div>
   </div>
@@ -162,13 +158,11 @@
     <h2 class="sec-title">Work with us</h2>
     <div class="wk-items">
       <div class="cell">
-        <span class="num num--big">01</span>
-        <h3 class="cell-title">Design Partnership</h3>
+        <div class="cell-head"><span class="num num--big">01</span><h3 class="cell-title">Design Partnership</h3></div>
         <p class="body">We deliver a fully documented design your team or supply chain can build.</p>
       </div>
       <div class="cell">
-        <span class="num num--big">02</span>
-        <h3 class="cell-title">Localized Production</h3>
+        <div class="cell-head"><span class="num num--big">02</span><h3 class="cell-title">Localized Production</h3></div>
         <p class="body">We take a design through to anchored production within Poland's defense industrial base — supplier qualification, technology transfer, manufacturing ramp-up.</p>
       </div>
     </div>
@@ -236,15 +230,15 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       +'</g>';
   }
   function label(x2){ // title + body sit ABOVE the grid, clear of the rail
-    return '<foreignObject class="gt-label" style="--d:5.6s" x="'+(x2-150)+'" y="78" width="300" height="64">'
+    return '<foreignObject class="gt-label" style="--d:5.6s" x="'+(x2-150)+'" y="66" width="300" height="110">'
       +'<div xmlns="http://www.w3.org/1999/xhtml" class="git-col git-col--svg">'
       +'<span class="num num--big">04</span><h3 class="cell-title">Manufacturing</h3></div></foreignObject>'
-      +'<foreignObject class="gt-label" style="--d:5.75s" x="'+(x2-150)+'" y="156" width="300" height="96">'
+      +'<foreignObject class="gt-label" style="--d:5.75s" x="'+(x2-150)+'" y="190" width="300" height="96">'
       +'<div xmlns="http://www.w3.org/1999/xhtml" class="git-col git-col--svg">'
       +'<p class="body">A validated design scales into volume production with selected tooling, processes, and supply chain.</p></div></foreignObject>';
   }
   function mfg(x2){
-    var fx=x2-44, fy=268, fw=88, fh=70;
+    var fx=x2-44, fy=300, fw=88, fh=70;
     var s='<rect class="gt-frame" style="--d:5.9s" x="'+fx+'" y="'+fy+'" width="'+fw+'" height="'+fh+'" rx="5" pathLength="1"/>';
     var ys=[fy+16,fy+35,fy+54], xs=[x2-33,x2-11,x2+11,x2+33], d=6.1, r, c;
     for(r=0;r<ys.length;r++){for(c=0;c<xs.length;c++){
@@ -258,7 +252,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     var cs=getComputedStyle(rail);
     var W=rail.clientWidth, gap=parseFloat(cs.columnGap)||parseFloat(cs.gap)||40;
     var colW=(W-2*gap)/3;
-    var x2=colW/2+(colW+gap), x3=colW/2+2*(colW+gap), H=390, R=20;
+    var x2=colW/2+(colW+gap), x3=colW/2+2*(colW+gap), H=404, R=20;
     var m=mfg(x2);
     var conn='<path class="gt-seg" style="--d:5.6s" d="M'+x3+' 178 L'+x3+' '+(m.enterY-R)+' Q'+x3+' '+m.enterY+' '+(x3-R)+' '+m.enterY+' L'+m.enterX+' '+m.enterY+'" pathLength="1"/>';
     var svg='<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMin meet">'+treeMarkup(x3-120)+conn+m.shape+label(x2)+'</svg>';
