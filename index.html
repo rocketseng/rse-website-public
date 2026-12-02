@@ -6,7 +6,7 @@
 <title>Rocket Science Engineering</title>
 <meta name="description" content="Specialized engineering for air defense critical subsystems. Seekers, solid motors, flight control, rocket design." />
 <link rel="icon" type="image/png" href="/assets/rse-logo-mark-BDW9lHj4.png" />
-  <link rel="stylesheet" crossorigin href="/assets/site-DZXMEkK4.css">
+  <link rel="stylesheet" crossorigin href="/assets/site-WflzIIyW.css">
 </head>
 <body>
 
@@ -253,6 +253,29 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   var raf;gr.addEventListener('scroll',function(){cancelAnimationFrame(raf);raf=requestAnimationFrame(mark);},{passive:true});
   btns.forEach(function(b,i){b.addEventListener('click',function(){gr.scrollTo({left:cells[i].offsetLeft-cells[0].offsetLeft,behavior:'smooth'});});});
   mark();
+})();
+
+/* phones: very gentle section assist — never pulls back, only finishes a move already made.
+   On scroll end: if the next section's top sits in the top ~20% of the screen after scrolling
+   down, glide it under the nav; if any section top is within ~40px of the nav line, align it. */
+(function(){
+  var mq=matchMedia('(max-width:820px)'),rm=matchMedia('(prefers-reduced-motion: reduce)');
+  var secs=[].slice.call(document.querySelectorAll('#expertise,#method,#work'));if(!secs.length)return;
+  var nav=document.querySelector('.nav'),lastY=scrollY,dir=0,touching=false,moving=false,auto=false,t,se='onscrollend'in window;
+  function settle(){
+    if(!mq.matches||rm.matches||touching)return;
+    if(auto){auto=false;return;}
+    var line=nav?nav.getBoundingClientRect().height:0,zone=innerHeight*0.2,best=null;
+    secs.forEach(function(el){var d=el.getBoundingClientRect().top-line;
+      if(Math.abs(d)<=40||(dir>0&&d>0&&d<zone)){if(best===null||Math.abs(d)<Math.abs(best))best=d;}});
+    if(best!==null&&Math.abs(best)>2){auto=true;scrollBy({top:best,behavior:'smooth'});}
+  }
+  addEventListener('scroll',function(){var y=scrollY;if(y!==lastY)dir=y>lastY?1:-1;lastY=y;moving=true;
+    if(!se){clearTimeout(t);t=setTimeout(function(){moving=false;settle();},140);}},{passive:true});
+  if(se)addEventListener('scrollend',function(){moving=false;settle();});
+  addEventListener('touchstart',function(){touching=true;auto=false;},{passive:true});
+  /* finger lifted while the page is already still (no momentum): settle now; otherwise scroll end will */
+  addEventListener('touchend',function(){touching=false;if(!moving)settle();},{passive:true});
 })();
 
 /* work with us — rocket flies a smooth, never-repeating "searching" path */
